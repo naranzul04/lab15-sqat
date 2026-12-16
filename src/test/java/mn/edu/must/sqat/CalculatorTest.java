@@ -95,4 +95,22 @@ class CalculatorTest {
                 IllegalArgumentException.class, () -> calc.divide(10, 0));
         assertEquals("0-д хуваах боломжгүй", ex.getMessage());
     }
+
+    @Test
+    @DisplayName("percentOf: энгийн хувь")
+    void percentOfBasic() {
+        assertEquals(25.0, calc.percentOf(1, 4), 0.0001);
+    }
+
+    @Test
+    @DisplayName("percentOf: a ба b тэнцүү")
+    void percentOfWhole() {
+        assertEquals(100.0, calc.percentOf(5, 5), 0.0001);
+    }
+
+    @Test
+    @DisplayName("percentOf: хуваагч 0 бол 0")
+    void percentOfZeroDenominator() {
+        assertEquals(0.0, calc.percentOf(5, 0), 0.0001);
+    }
 }
