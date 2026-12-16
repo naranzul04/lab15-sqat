@@ -25,6 +25,7 @@ public final class Calculator {
 
     /**
      * Хоёр тооны бүхэл хуваалт. Үлдэгдлийг хаяна (Java-ийн {@code /} оператор).
+     * {@code Integer.MIN_VALUE / -1} нь багтахгүй тул {@code Integer.MIN_VALUE} болж ойрно.
      *
      * @throws IllegalArgumentException хуваагч 0 үед
      */
